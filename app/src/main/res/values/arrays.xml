@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="suggestions_noms">
+        <item>Gluten</item>
+        <item>Lait</item>
+        <item>Œufs</item>
+        <item>Arachide</item>
+        <item>Fruits à coque</item>
+        <item>Soja</item>
+        <item>Poisson</item>
+        <item>Crustacés</item>
+        <item>Mollusques</item>
+        <item>Sésame</item>
+        <item>Céleri</item>
+        <item>Moutarde</item>
+        <item>Lupin</item>
+        <item>Sulfites</item>
+    </string-array>
+
+    <string-array name="suggestions_synonymes">
+        <item>blé, farine, orge, seigle, avoine, épeautre, kamut, semoule, malt, chapelure, pain, couscous, pâtes, nouilles de blé, boulgour, frik, biscuit</item>
+        <item>lactose, fromage, beurre, crème, yaourt, caséine, caséinate, lactosérum, petit-lait, babeurre, ghee, mozzarella, parmesan, emmental, gruyère, cheddar, ricotta, mascarpone, béchamel, lben, raïb</item>
+        <item>oeuf, jaune d\'oeuf, blanc d\'oeuf, mayonnaise, albumine, ovalbumine, lysozyme, meringue</item>
+        <item>cacahuète, beurre de cacahuète, huile d\'arachide</item>
+        <item>amande, noisette, noix, noix de cajou, pistache, noix de pécan, noix du Brésil, macadamia, praliné, frangipane, nougat, pignon</item>
+        <item>soya, tofu, lécithine de soja, sauce soja, edamame, miso, tempeh</item>
+        <item>thon, saumon, cabillaud, anchois, sardine, merlu, dorade, loup de mer, sauce de poisson, surimi</item>
+        <item>crevette, crabe, homard, langouste, langoustine, écrevisse</item>
+        <item>moule, huître, calamar, seiche, poulpe, encornet, escargot, palourde, coquille saint-jacques</item>
+        <item>tahini, tahina, graines de sésame, huile de sésame, halwa chamia, gomasio</item>
+        <item>céleri-rave, céleri branche, sel de céleri</item>
+        <item>graines de moutarde, huile de moutarde, sauce moutarde</item>
+        <item>lupini, farine de lupin</item>
+        <item>vin, vinaigre, fruits secs, abricots secs, dioxyde de soufre, bisulfite, E220</item>
+    </string-array>
+
+    <string-array name="fiches_symptomes">
+        <item>Ballonnements, douleurs abdominales, diarrhée, fatigue. Chez les cœliaques, lésions de l\'intestin même avec de petites quantités.</item>
+        <item>Urticaire, eczéma, vomissements, diarrhée, nez qui coule. Rarement choc anaphylactique.</item>
+        <item>Rougeurs, urticaire, gonflement des lèvres, troubles digestifs, parfois gêne respiratoire.</item>
+        <item>Démangeaisons dans la bouche, gonflement de la gorge, difficulté à respirer. Risque élevé de choc anaphylactique.</item>
+        <item>Picotements dans la bouche, urticaire, gonflement du visage, gêne respiratoire, choc anaphylactique possible.</item>
+        <item>Urticaire, démangeaisons, troubles digestifs, nez qui coule.</item>
+        <item>Urticaire, vomissements, gonflement, gêne respiratoire. Les vapeurs de cuisson peuvent suffire à déclencher une réaction.</item>
+        <item>Urticaire, gonflement des lèvres, vomissements, asthme, choc anaphylactique possible.</item>
+        <item>Douleurs abdominales, vomissements, urticaire, gêne respiratoire.</item>
+        <item>Urticaire, gonflement, asthme, choc anaphylactique possible même avec de petites quantités.</item>
+        <item>Démangeaisons dans la bouche, urticaire, gonflement, parfois réaction grave.</item>
+        <item>Urticaire, gonflement de la bouche, troubles digestifs, gêne respiratoire.</item>
+        <item>Urticaire, gonflement, asthme. Réaction croisée fréquente chez les allergiques à l\'arachide.</item>
+        <item>Crise d\'asthme, toux, maux de tête, rougeurs, surtout chez les personnes asthmatiques.</item>
+    </string-array>
+
+    <string-array name="fiches_conseils">
+        <item>Préférez le riz, le maïs, le sarrasin et le quinoa. Attention à la contamination dans les fritures et les sauces épaissies à la farine.</item>
+        <item>Utilisez des boissons végétales (riz, avoine, amande si toléré). Lisez les étiquettes des plats industriels, du pain et des charcuteries.</item>
+        <item>Méfiez-vous des pâtisseries, de la panure, des sauces et des pâtes fraîches. Certains vaccins contiennent des traces d\'œuf : signalez-le au médecin.</item>
+        <item>Gardez toujours votre stylo d\'adrénaline sur vous. Évitez les produits « peut contenir des traces » et prévenez le restaurant.</item>
+        <item>Vérifiez les desserts orientaux, le pesto, les céréales et le chocolat. Les traces suffisent parfois à déclencher une réaction.</item>
+        <item>Le soja se cache dans les plats industriels, les sauces asiatiques et les substituts de viande. Lisez la liste des additifs.</item>
+        <item>Évitez les bouillons, les sauces asiatiques et les huiles de friture partagées avec du poisson.</item>
+        <item>Attention aux soupes de poisson, paellas et plats asiatiques. Le même bouillon peut servir pour plusieurs plats.</item>
+        <item>Vérifiez les plats de fruits de mer et les sauces. Les calamars frits partagent souvent l\'huile des autres fritures.</item>
+        <item>Méfiez-vous du pain, des biscuits, du houmous et des desserts orientaux comme la halwa.</item>
+        <item>Le céleri se cache dans les soupes, bouillons cubes, épices et charcuteries.</item>
+        <item>Attention aux sauces, vinaigrettes, mayonnaises et plats préparés.</item>
+        <item>La farine de lupin est utilisée dans certains pains et pâtisseries. Lisez les étiquettes.</item>
+        <item>Vérifiez les vins, vinaigres, fruits secs et jus industriels. Mentionnés sur l\'étiquette au-delà de 10 mg/kg.</item>
+    </string-array>
+
+    <string-array name="alternatives">
+        <item>riz, maïs, sarrasin, quinoa, fécule de pomme de terre</item>
+        <item>boisson de riz, boisson d\'avoine, crème de coco, huile d\'olive</item>
+        <item>compote de pommes, banane écrasée, graines de lin</item>
+        <item>graines de tournesol grillées, pois chiches grillés</item>
+        <item>graines de courge, graines de tournesol, raisins frais</item>
+        <item>pois chiches, lentilles, jus de citron salé</item>
+        <item>poulet, lentilles, champignons</item>
+        <item>poulet, champignons, coeurs de palmier</item>
+        <item>champignons, poulet, courgettes</item>
+        <item>graines de pavot, graines de courge, huile d\'olive</item>
+        <item>fenouil, persil, carotte</item>
+        <item>jus de citron, curcuma, herbes fraîches</item>
+        <item>riz, maïs, fécule de pomme de terre</item>
+        <item>jus de citron, fruits frais</item>
+    </string-array>
+
+    <string-array name="plats_noms">
+        <item>Couscous à l\'agneau</item>
+        <item>Brik à l\'oeuf</item>
+        <item>Lablabi</item>
+        <item>Ojja merguez</item>
+        <item>Chorba frik</item>
+        <item>Mloukhia</item>
+        <item>Kafteji</item>
+        <item>Fricassé</item>
+        <item>Salade méchouia</item>
+        <item>Tajine tunisien</item>
+        <item>Pizza margherita</item>
+        <item>Lasagnes</item>
+        <item>Quiche lorraine</item>
+        <item>Burger</item>
+        <item>Sushi au saumon</item>
+        <item>Pad thaï</item>
+        <item>Salade César</item>
+        <item>Paella</item>
+        <item>Spaghetti bolognaise</item>
+        <item>Poulet rôti et frites</item>
+        <item>Soupe de lentilles</item>
+        <item>Makroudh</item>
+        <item>Bambalouni</item>
+        <item>Assida zgougou</item>
+        <item>Baklawa</item>
+        <item>Crêpes</item>
+        <item>Tiramisu</item>
+        <item>Mousse au chocolat</item>
+        <item>Crème caramel</item>
+        <item>Salade de fruits</item>
+    </string-array>
+
+    <string-array name="plats_categories">
+        <item>Tunisien</item>
+        <item>Tunisien</item>
+        <item>Tunisien</item>
+        <item>Tunisien</item>
+        <item>Tunisien</item>
+        <item>Tunisien</item>
+        <item>Tunisien</item>
+        <item>Tunisien</item>
+        <item>Tunisien</item>
+        <item>Tunisien</item>
+        <item>International</item>
+        <item>International</item>
+        <item>International</item>
+        <item>International</item>
+        <item>International</item>
+        <item>International</item>
+        <item>International</item>
+        <item>International</item>
+        <item>International</item>
+        <item>International</item>
+        <item>International</item>
+        <item>Dessert</item>
+        <item>Dessert</item>
+        <item>Dessert</item>
+        <item>Dessert</item>
+        <item>Dessert</item>
+        <item>Dessert</item>
+        <item>Dessert</item>
+        <item>Dessert</item>
+        <item>Dessert</item>
+    </string-array>
+
+    <string-array name="plats_ingredients">
+        <item>semoule, agneau, pois chiches, carottes, courgettes, navets, tomate, huile d\'olive, harissa</item>
+        <item>feuille de brick à la farine, oeuf, thon, persil, câpres, huile de friture</item>
+        <item>pois chiches, pain rassis, cumin, ail, harissa, oeuf, huile d\'olive, thon, câpres</item>
+        <item>tomate, poivron, merguez, oeuf, harissa, ail, huile d\'olive</item>
+        <item>frik, agneau, tomate, pois chiches, céleri, oignon, persil</item>
+        <item>poudre de corète, boeuf, huile d\'olive, ail, laurier</item>
+        <item>poivron, courgette, citrouille, pomme de terre, tomate, oeuf, huile de friture</item>
+        <item>pain frit à la farine, thon, oeuf dur, pomme de terre, olives, harissa</item>
+        <item>poivron grillé, tomate grillée, ail, oignon, huile d\'olive, thon, oeuf dur</item>
+        <item>oeuf, poulet, fromage râpé, pomme de terre, persil, chapelure, cannelle</item>
+        <item>farine, levure, tomate, mozzarella, basilic, huile d\'olive</item>
+        <item>pâtes, boeuf haché, tomate, oignon, béchamel, lait, beurre, farine, parmesan</item>
+        <item>farine, beurre, oeuf, crème, lardons, muscade</item>
+        <item>pain aux graines de sésame, boeuf, cheddar, salade, tomate, sauce moutarde, cornichons</item>
+        <item>riz, saumon, algue nori, vinaigre de riz, sauce soja, sésame, wasabi</item>
+        <item>nouilles de riz, crevettes, oeuf, cacahuètes, sauce de poisson, tofu, citron vert</item>
+        <item>laitue, poulet, croûtons de pain, parmesan, oeuf, anchois, moutarde, huile d\'olive</item>
+        <item>riz, crevettes, moules, calamar, poulet, poivron, petits pois, safran</item>
+        <item>pâtes, boeuf haché, tomate, oignon, carotte, céleri, parmesan</item>
+        <item>poulet, pommes de terre, huile de tournesol, ail, thym, sel</item>
+        <item>lentilles, carotte, oignon, cumin, huile d\'olive</item>
+        <item>semoule, dattes, huile, miel, eau de fleur d\'oranger</item>
+        <item>farine, levure, sucre, huile de friture</item>
+        <item>graines de pin d\'Alep, farine, sucre, lait, oeuf, amande, pistache, noisette</item>
+        <item>feuilles de filo à la farine, amande, pistache, noisette, beurre, miel</item>
+        <item>farine, oeuf, lait, beurre, sucre</item>
+        <item>mascarpone, oeuf, sucre, café, biscuits à la cuillère, cacao</item>
+        <item>chocolat noir, oeuf, sucre, crème</item>
+        <item>lait, oeuf, sucre, vanille, caramel</item>
+        <item>orange, pomme, banane, fraise, menthe</item>
+    </string-array>
+</resources>
